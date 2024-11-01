@@ -10,6 +10,8 @@ docker login
 ```
 docker pull stacksimplify/dockerintro-springboot-helloworld-rest-api:1.0.0-RELEASE
 ```
+check image in dockerhub link under
+https://hub.docker.com/r/stacksimplify/dockerintro-springboot-helloworld-rest-api
 
 ## Step-3: Run the downloaded Docker Image & Access the Application
 - Copy the docker image name from Docker Hub
@@ -42,9 +44,9 @@ kalyanreddy@Kalyans-Mac-mini-2 ~ %
 
 ## Step-4: List Running Containers
 ```
-docker ps
-docker ps -a
-docker ps -a -q
+docker ps  currently running processes(containers) - output:  container ID/Name, image, command, creation time, status, ports,
+docker ps -a      all containers- both active and inactive containers. Output:  Exited or Created.
+docker ps -a -q   Lists only the container IDs of all containers, including running and stopped ones.
 ```
 
 ## Step-5: Connect to Container Terminal
